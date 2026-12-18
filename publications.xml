@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<dblpperson name="Ugo Dal Lago" pid="44/3105" n="265">
+<dblpperson name="Ugo Dal Lago" pid="44/3105" n="267">
 <person key="homepages/44/3105" mdate="2021-07-24">
 <author pid="44/3105">Ugo Dal Lago</author>
 <url>http://www.cs.unibo.it/~dallago/</url>
@@ -73,6 +73,18 @@
 <ee type="oa">https://doi.org/10.4230/LIPIcs.CONCUR.2026.29</ee>
 <crossref>conf/concur/2026</crossref>
 <url>db/conf/concur/concur2026.html#LagoG26</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/fsttcs/LagoG26" mdate="2026-12-09">
+<author pid="44/3105">Ugo Dal Lago</author>
+<author pid="324/2011">Giulia Giusti</author>
+<title>(Implicitly) Characterizing Probabilistic Polynomial Time as Used in Cryptography.</title>
+<pages>23:1-23:17</pages>
+<year>2026</year>
+<booktitle>FSTTCS</booktitle>
+<ee type="oa">https://doi.org/10.4230/LIPIcs.FSTTCS.2026.23</ee>
+<crossref>conf/fsttcs/2026</crossref>
+<url>db/conf/fsttcs/fsttcs2026.html#LagoG26</url>
 </inproceedings>
 </r>
 <r><inproceedings key="conf/ictcs/CatoziLV26" mdate="2026-09-29">
@@ -224,6 +236,19 @@
 <journal>CoRR</journal>
 <ee type="oa">https://doi.org/10.48550/arXiv.2609.35691</ee>
 <url>db/journals/corr/corr2609.html#abs-2609-35691</url>
+<stream>streams/journals/corr</stream>
+</article>
+</r>
+<r><article publtype="informal" key="journals/corr/abs-2610-14739" mdate="2026-11-17">
+<author pid="44/3105">Ugo Dal Lago</author>
+<author pid="324/2011">Giulia Giusti</author>
+<title>(Implicitly) Characterizing Probabilistic Polynomial Time as Used in Cryptography.</title>
+<year>2026</year>
+<month>October</month>
+<volume>abs/2610.14739</volume>
+<journal>CoRR</journal>
+<ee type="oa">https://doi.org/10.48550/arXiv.2610.14739</ee>
+<url>db/journals/corr/corr2610.html#abs-2610-14739</url>
 <stream>streams/journals/corr</stream>
 </article>
 </r>
@@ -1040,10 +1065,10 @@
 <url>db/journals/corr/corr2211.html#abs-2211-06671</url>
 </article>
 </r>
-<r><article key="journals/lmcs/BreuvartLH21" mdate="2023-01-31">
+<r><article key="journals/lmcs/BreuvartLH21" mdate="2026-12-11">
 <author pid="13/11469">Flavien Breuvart</author>
 <author orcid="0000-0001-9200-070X" pid="44/3105">Ugo Dal Lago</author>
-<author pid="194/3097">Agathe Herrou</author>
+<author orcid="0009-0005-7440-4117" pid="194/3097">Agathe Herrou</author>
 <title>On Higher-Order Probabilistic Subrecursion.</title>
 <year>2021</year>
 <volume>17</volume>
@@ -2806,8 +2831,8 @@
 <url>db/journals/corr/corr1107.html#abs-1107-4478</url>
 </article>
 </r>
-<r><article key="journals/corr/abs-0904-2675" mdate="2026-10-01">
-<author pid="44/3105">Ugo Dal Lago</author>
+<r><article key="journals/corr/abs-0904-2675" mdate="2026-12-11">
+<author orcid="0000-0001-9200-070X" pid="44/3105">Ugo Dal Lago</author>
 <author pid="h/MartinHofmann">Martin Hofmann 0001</author>
 <title>Bounded Linear Logic, Revisited</title>
 <ee type="oa">https://doi.org/10.2168/LMCS-6(4:7)2010</ee>
